@@ -1,0 +1,12 @@
+:root { --bg:#20463c; --ink:#f8ead0; --btn:#e9b04c; --btnink:#2a1c0c; --field:#fff; --line:#e9b04c; --hot:#ff8a5c; --bad:#ffb59b; --head:'Yeseva One',serif; --body:Mukta,sans-serif; --w:700px; --r:9px; }
+* { box-sizing:border-box; margin:0; } [hidden] { display:none !important; }
+body { min-height:100dvh; background:var(--bg); color:var(--ink); font:400 18px/1.45 var(--body); -webkit-tap-highlight-color:transparent; }
+main { max-width:var(--w,680px); margin:auto; padding:22px 18px 60px; display:grid; gap:20px; }
+h1,h2,h3 { font-family:var(--head); line-height:1.08; text-wrap:balance; } h1 { font-size:clamp(38px,9vw,64px); } h2 { font-size:27px; }
+button,input,select,textarea { font:inherit; color:inherit; } button { cursor:pointer; border:0; padding:13px 18px; background:var(--btn); color:var(--btnink); font-weight:600; border-radius:var(--r,0); touch-action:manipulation; } button:hover:not(:disabled) { filter:brightness(1.07); } button:active:not(:disabled) { transform:translateY(2px); } button:disabled { opacity:.5; cursor:default; }
+.plain { background:none; color:inherit; text-decoration:underline; padding:8px 0; font-weight:400; }
+input,select,textarea { width:100%; padding:12px 13px; background:var(--field); border:2px solid var(--line); border-radius:var(--r,0); font-size:17px; } label { display:grid; gap:5px; font-size:16px; } form { display:grid; gap:14px; }
+:focus-visible { outline:3px solid var(--hot); outline-offset:2px; } .err { color:var(--bad); min-height:1.4em; } .row { display:flex; flex-wrap:wrap; gap:12px; align-items:center; } canvas { display:block; width:100%; } ul { list-style:none; padding:0; }
+@media (prefers-reduced-motion:reduce) { * { animation:none !important; transition:none !important; } }
+
+h1 { font-weight:400; } main { gap:10px; padding-top:10px; } #top { display:flex; justify-content:space-between; align-items:baseline; gap:12px; } #top h1 { font-size:34px; } #cv { width:min(100%,calc(100dvh - 218px)); min-width:min(100%,330px); justify-self:center; aspect-ratio:1; touch-action:none; user-select:none; -webkit-user-select:none; } #msg { text-align:center; font-size:20px; font-weight:600; min-height:30px; } #pos { padding:0; accent-color:#e9b04c; height:38px; border:0; background:none; touch-action:none; } .score b { font:400 25px/1 var(--head); }
